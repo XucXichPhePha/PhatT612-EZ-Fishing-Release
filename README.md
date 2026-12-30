@@ -139,7 +139,7 @@ Không. Nó đã bật sẵn khi app kết nối. Nếu thấy rối mắt, bạ
 
 ## 💙 Ủng hộ mình tại
 
-App là miễn phí. Nếu thấy hữu ích và muốn mời mình một ly nước, bạn có thể quét mã dưới đây. Không bắt buộc đâu.
+Nừn ná na na cảm ơn anh anh độ mixi
 
 <p align="center">
   <a href="assets/donate-qr.png"><img src="assets/donate-qr.png" width="270" alt="Mã QR VietQR ủng hộ Bùi Tấn Phát, số điện thoại 0788071165" /></a>
