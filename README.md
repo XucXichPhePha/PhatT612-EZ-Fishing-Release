@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/XucXichPhePha/PhatT612-EZ-Fishing-Release/releases/latest"><img src="https://img.shields.io/badge/T%E1%BA%A3i%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t-.exe-22c55e?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Tải bản mới nhất" /></a>
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-1.7.2.1-0ea5e9?style=for-the-badge" alt="Phiên bản 1.7.2.1" />
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-1.7.2.2-0ea5e9?style=for-the-badge" alt="Phiên bản 1.7.2.2" />
   <img src="https://img.shields.io/badge/Windows-64--bit-2563eb?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Windows 64-bit" />
   <img src="https://img.shields.io/badge/Play%20Together-28.12.2026-0f766e?style=for-the-badge" alt="Play Together 28.12.2026" />
 </p>
@@ -21,7 +21,7 @@
 ## 🐟 Hình ảnh
 
 <p align="center">
-  <img src="assets/menu.png" width="820" alt="Tab Tổng quan của PhatT612's EZ Fishing bản 1.7.2.1" />
+  <img src="assets/menu.png" width="820" alt="Tab Tổng quan của PhatT612's EZ Fishing" />
 </p>
 <p align="center"><sub>Tab Tổng quan: trạng thái câu, số liệu và thẻ ủng hộ.</sub></p>
 
@@ -43,17 +43,20 @@
   <a href="https://github.com/XucXichPhePha/PhatT612-EZ-Fishing-Release/releases/latest"><img src="https://img.shields.io/badge/T%E1%BA%A2I%20FILE%20.EXE-C%C3%81C%20B%E1%BA%A2N%20M%E1%BB%9AI-22c55e?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Tải file exe" /></a>
 </p>
 
-File cần tải: **PhatT612-EZ-Fishing-v1.7.2.1-Single.exe**. Chỉ một file, không cần cài thêm phần mềm nào.
+File cần tải: **PhatT612-EZ-Fishing-v1.7.2.2-Single.exe**. Chỉ một file, không cần cài thêm phần mềm nào.
 
 Mã kiểm tra file (SHA-256):
 
 ```text
-AE7148ACA686B994C35BCD7C47B6469016B20E88EB3E6CD6248572145011D0B1
+42EF696CCCD78005A673EF5F72A368A1CE7985CBAE3A0F67D6F02FEBE5D519B5
 ```
 
 > [!NOTE]
-> Bản **1.7.2.1** dùng cho Play Together trên máy tính, dữ liệu ngày **28/12/2026**.
+> Bản **1.7.2.2** dùng cho Play Together trên máy tính, dữ liệu ngày **28/12/2026**.
 > Nếu game cập nhật tiếp, có thể phải chờ bản app mới.
+
+> [!TIP]
+> **Mới ở 1.7.2.2:** sửa lỗi game tắt khi chuyển bản đồ lúc đang bật xem vật thể. Khi bản đồ bắt đầu đổi, app dừng các thao tác cũ ngay; bạn chỉ cần đóng rồi mở lại app để đi tiếp.
 
 ---
 
