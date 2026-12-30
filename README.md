@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Một app nhỏ cho Play Together trên máy tính.</b><br />
+  <b>Tool antiban Play Together trên máy tính.</b><br />
   Câu cá, đập đá, đào cổ vật và xem vật thể quanh mình trong một cửa sổ gọn.
 </p>
 
