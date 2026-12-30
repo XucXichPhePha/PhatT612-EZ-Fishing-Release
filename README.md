@@ -84,11 +84,12 @@ D3480DDD9938D42ECAF6C75D3A9A32927B274527FD5C5054806CE36D71DC84F7
 2. Mở Play Together, vào nhân vật và đợi vào hẳn trong game.
 3. Mở file vừa tải. Lần đầu app sẽ chuẩn bị vài giây rồi hiện cửa sổ.
 4. Bấm **Kết nối game**. Khi thấy tên nhân vật cạnh chữ “Xin chào” là app đã sẵn sàng.
-5. Chọn việc bạn muốn làm:
+5. **Lưu ý:** Để cần câu ở ô thứ 1, xẻng để đào cổ vật ở ô thứ 2, búa/cây cúp để đào đá ở ô thứ 3 
+6. Chọn việc bạn muốn làm:
    - **Câu cá:** vào tab **Câu cá**, tích những bóng muốn giữ rồi bấm **Bắt đầu auto**.
    - **Đập đá:** vào tab **Khai thác**, bật **Tự động đập đá (đi bộ)**.
    - **Đào cổ vật:** vào tab **Khai thác**, bật **Tự động đào cổ vật (đi bộ)**.
-6. Làm xong thì tắt công tắc, bấm **Ngắt kết nối** rồi mới đóng app.
+7. Làm xong thì tắt công tắc, bấm **Ngắt kết nối** rồi mới đóng app.
 
 > [!TIP]
 > Trước khi dùng đập đá hoặc đào cổ vật, hãy xếp cần câu, xẻng, búa vào ô yêu thích số 1, 2, 3 trong túi đồ. App sẽ tự lấy món phù hợp.
