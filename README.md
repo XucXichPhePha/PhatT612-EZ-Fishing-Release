@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/XucXichPhePha/PhatT612-EZ-Fishing-Release/releases/latest"><img src="https://img.shields.io/badge/T%E1%BA%A3i%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t-.exe-22c55e?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Tải bản mới nhất" /></a>
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-1.7.2.3-0ea5e9?style=for-the-badge" alt="Phiên bản 1.7.2.3" />
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-1.7.2.4-0ea5e9?style=for-the-badge" alt="Phiên bản 1.7.2.4" />
   <img src="https://img.shields.io/badge/Windows-64--bit-2563eb?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Windows 64-bit" />
   <img src="https://img.shields.io/badge/Play%20Together-28.12.2026-0f766e?style=for-the-badge" alt="Play Together 28.12.2026" />
 </p>
@@ -43,21 +43,20 @@
   <a href="https://github.com/XucXichPhePha/PhatT612-EZ-Fishing-Release/releases/latest"><img src="https://img.shields.io/badge/T%E1%BA%A2I%20FILE%20.EXE-C%C3%81C%20B%E1%BA%A2N%20M%E1%BB%9AI-22c55e?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Tải file exe" /></a>
 </p>
 
-File cần tải: **PhatT612-EZ-Fishing-v1.7.2.3-Single.exe**. Chỉ một file, không cần cài thêm phần mềm nào.
+File cần tải: **PhatT612-EZ-Fishing-v1.7.2.4-Single.exe**. Chỉ một file, không cần cài thêm phần mềm nào.
 
 Mã kiểm tra file (SHA-256):
 
 ```text
-D3480DDD9938D42ECAF6C75D3A9A32927B274527FD5C5054806CE36D71DC84F7
+9EE8EDA5995A296B767F32EDA9CA877359D0B82ED0448B6093E4977A0D5819D4
 ```
 
 > [!NOTE]
-> Bản **1.7.2.3** dùng cho Play Together trên máy tính, dữ liệu ngày **28/12/2026**.
+> Bản **1.7.2.4** dùng cho Play Together trên máy tính, dữ liệu ngày **28/12/2026**.
 > Nếu game cập nhật tiếp, có thể phải chờ bản app mới.
 
 > [!TIP]
-> **Mới ở 1.7.2.3:** đang câu mà đổi lọc bóng sẽ không còn làm kẹt trạng thái chờ cá. Lọc đang câu được giữ nguyên; thay đổi chỉ dùng cho lượt kế tiếp. Sau 60 giây không cắn, app tự thu cần và thả lại.
-> Bản này cũng gồm bản sửa lỗi tắt game khi chuyển bản đồ ở 1.7.2.2.
+> **Mới ở 1.7.2.4:** ESP vẫn hiện khi tự câu mà không làm trượt lệnh kéo cá; tự câu đọc bậc bóng tối đa 30 giây khi đã có bóng và không còn hiện “Bóng ?”; thêm trạng thái “Đã câu bóng : Bóng N” cùng bảng đã câu/đã bỏ qua cho Bóng 1–7. Tự đập đá biết tránh các đoạn tường đã đánh dấu, không nhảy qua tường. Bản này cũng gồm các bản sửa lỗi chuyển bản đồ và đổi lọc bóng của 1.7.2.2–1.7.2.3.
 
 ---
 
